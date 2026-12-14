@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agasthyanath GS — Senior AI/ML &amp; Edge AI Engineer</title>
+  <meta name="description" content="Portfolio of Agasthyanath GS — Senior Software Engineer in AI/ML with 6 years of experience across Edge AI, Computer Vision, Gen-AI, RAG, ONNX, TensorFlow, PyTorch, and AWS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>AGASTHYANATH<span class="accent">.AI</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <span class="theme-icon">☀</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>6+ Years • Senior AI/ML &amp; Edge Engineer • Kochi, India</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Agasthyanath GS</span>
+          </h1>
+          <p class="hero-subtitle">
+            <span class="mono-tag">PYTHON</span>
+            <span class="sep">|</span>
+            <span class="mono-tag">COMPUTER VISION</span>
+            <span class="sep">|</span>
+            <span class="mono-tag">EDGE AI &amp; ONNX</span>
+            <span class="sep">|</span>
+            <span class="mono-tag">GEN-AI &amp; RAG</span>
+          </p>
+          <p class="hero-desc">
+            I architect, prune, quantize, and deploy production deep learning and agentic Gen-AI systems — from silicon-level MPUs &amp; MCUs (RZV2H, RZV2L, RA8D1, i.MX RT600) to scalable cloud backends on AWS &amp; Azure.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">Explore Live Project Demos ↓</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <a href="https://github.com/Agasthyanath-GS" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-val">6+</span>
+              <span class="metric-label">Years in AI/ML</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">12+</span>
+              <span class="metric-label">End-to-End Projects</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">6+</span>
+              <span class="metric-label">Edge SoCs &amp; Boards</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-terminal reveal">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">agasthyanath@edge-ai:~</span>
+            </div>
+            <div class="terminal-body">
+              <div class="term-line"><span class="prompt">$</span> <span class="cmd">whoami --profile</span></div>
+              <div class="term-out">{
+  "name": "Agasthyanath GS",
+  "role": "Sr Software Engineer - AI/ML",
+  "company": "Quest-Global, Kochi",
+  "core_stack": ["PyTorch", "TensorFlow", "ONNX", "OpenCV"],
+  "genai_stack": ["OpenAI", "LangChain", "CrewAI", "FAISS"],
+  "edge_targets": ["RZV2H", "RZV2L", "RA8D1", "i.MX RT600"],
+  "cloud": ["AWS (EC2, SageMaker, RDS)", "Azure", "Docker"]
+}</div>
+              <div class="term-line"><span class="prompt">$</span> <span class="cmd">./status.sh</span></div>
+              <div class="term-out success">✔ Ready for Edge AI, Computer Vision &amp; Gen-AI Architecture</div>
+              <div class="term-cursor">_</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // OVERVIEW</span>
+          <h2>Bridging Silicon-Level Edge AI &amp; Cloud-Scale Gen-AI</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Model Optimization &amp; Edge Deployment</h3>
+            <p>
+              Extensive expertise in transfer learning, structured pruning, retraining, INT8 quantization, and ONNX/TFLite porting for resource-constrained MPUs, MCUs, and smart-glass devices.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Computer Vision &amp; Industrial AI</h3>
+            <p>
+              Built real-time defect detection, bearing fault monitoring via Meta Smart Glasses, and automated inspection pipelines delivering sub-20ms inference and automated diagnostic reporting.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Agentic Gen-AI &amp; RAG Systems</h3>
+            <p>
+              Engineered multi-agent workflows with CrewAI, LangGraph, OpenAI, and FAISS vector stores for semantic QA chatbots, UVM generation, log analysis, and automated technical documentation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // CAREER TIMELINE</span>
+          <h2>Work Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Sr Software Engineer — AI/ML</h3>
+                  <p class="company">Quest-Global • Kochi, Kerala</p>
+                </div>
+                <span class="badge badge-active">Mar 2023 — Present</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Architected TAO-TLT Jupyter pipelines for MobileNetV2, BYOM, and SegFormer (training, structured pruning, retraining, and deployment to RZV2H, RZV2L, and RA8D1).</li>
+                <li>Conducted standardized AI benchmarking across leading semiconductor SoCs using ONNX, Matplotlib, and Seaborn; integrated RHUMI compiler and TFLite quantization.</li>
+                <li>Engineered Gen-AI &amp; RAG systems using OpenAI, FAISS, and CrewAI (QA Chatbot, UVM-generator, log analyzer, and document generator).</li>
+                <li>Built real-time Computer Vision solutions including True Sight welding defect detection and Meta Smart Glasses bearing fault detection.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Data Scientist</h3>
+                  <p class="company">Memstech • Coimbatore</p>
+                </div>
+                <span class="badge">Jan 2021 — Mar 2023</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Developed Decision Support System (DSS) models within an Order Management System to streamline vendor selection using historical client data.</li>
+                <li>Built IoT predictive maintenance pipelines for motor bearing fault detection using Nordic Thingy:52 sensors and BLED112-V1 Bluetooth telemetry.</li>
+                <li>Engineered real-time Mask Detection computer vision systems with live monitor streaming and automated compliance logging.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Python Developer</h3>
+                  <p class="company">Infolks • Palakkad</p>
+                </div>
+                <span class="badge">Aug 2020 — Jan 2021</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Built Python automation, data processing pipelines, and annotation/backend tooling for computer vision datasets.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // INTERACTIVE SHOWCASE</span>
+          <h2>Featured Projects &amp; Live Visual Demos</h2>
+          <p class="section-sub">Animated architecture &amp; inference previews generated for key systems. Click any project to inspect details.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All Projects (12)</button>
+          <button class="filter-btn" data-filter="cv-edge">Computer Vision &amp; Edge</button>
+          <button class="filter-btn" data-filter="genai">Gen-AI &amp; Agents</button>
+          <button class="filter-btn" data-filter="iot-systems">IoT &amp; Enterprise</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. TAO-TLT -->
+          <article class="project-card reveal" data-category="cv-edge" data-project="tao-tlt">
+            <div class="project-media">
+              <img src="assets/gifs/tao_tlt_pipeline.gif" alt="TAO-TLT AI Model Pipeline animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>TAO-TLT</span><span>Pruning</span><span>RZV2H / RA8D1</span>
+              </div>
+              <h3>TAO-TLT AI Model Pipeline</h3>
+              <p>End-to-end Jupyter pipelines for MobileNetV2, BYOM, and SegFormer covering training, pruning, retraining, evaluation, and deployment to Renesas edge boards.</p>
+              <button class="text-link open-modal" data-project="tao-tlt">Inspect Architecture →</button>
+            </div>
+          </article>
+
+          <!-- 2. Welding Defect -->
+          <article class="project-card reveal" data-category="cv-edge" data-project="welding">
+            <div class="project-media">
+              <img src="assets/gifs/welding_defect.gif" alt="Welding Defect Detection Pipeline animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Computer Vision</span><span>True Sight</span><span>Real-Time</span>
+              </div>
+              <h3>Welding Defect Detection Pipeline</h3>
+              <p>Real-time multi-source defect detection &amp; monitoring within True Sight to classify weld defects, flag failures, and generate downloadable diagnostic reports.</p>
+              <button class="text-link open-modal" data-project="welding">Inspect Architecture →</button>
+            </div>
+          </article>
+
+          <!-- 3. Meta Glass -->
+          <article class="project-card reveal" data-category="cv-edge" data-project="meta-glass">
+            <div class="project-media">
+              <img src="assets/gifs/meta_glass_bearing.gif" alt="Bearing Fault Detection Meta Glass animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Meta SDK</span><span>Android Studio</span><span>OpenCV</span>
+              </div>
+              <h3>Bearing Fault Detection (Meta Glass)</h3>
+              <p>Captures live POV video from Meta smart glasses, classifies faulty vs. healthy motor bearings in real time, and streams bounding-box overlays to Android.</p>
+              <button class="text-link open-modal" data-project="meta-glass">Inspect Architecture →</button>
+            </div>
+          </article>
+
+          <!-- 4. Gen-AI RAG & CrewAI -->
+          <article class="project-card reveal" data-category="genai" data-project="genai-rag">
+            <div class="project-media">
+              <img src="assets/gifs/genai_rag_crewai.gif" alt="Gen-AI RAG Chatbot and CrewAI Workflow animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>OpenAI</span><span>FAISS</span><span>CrewAI</span>
+              </div>
+              <h3>RAG QA Chatbot &amp; Design-by-AI Suite</h3>
+              <p>Semantic-chunking FAISS RAG chatbot plus a CrewAI agentic UI suite featuring UVM-generator, log-analyzer, parser, and automated document generator.</p>
+              <button class="text-link open-modal" data-project="genai-rag">Inspect Architecture →</button>
+            </div>
+          </article>
+
+          <!-- 5. AI Benchmarking & Quantization -->
+          <article class="project-card reveal" data-category="cv-edge" data-project="benchmarking">
+            <div class="project-media">
+              <img src="assets/gifs/ai_benchmarking.gif" alt="AI Benchmarking and RHUMI Quantization animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>ONNX</span><span>RHUMI / TFLite</span><span>Seaborn</span>
+              </div>
+              <h3>AI Benchmarking, Pruning &amp; RHUMI</h3>
+              <p>Cross-board semiconductor AI benchmarking, structured pruning for RZV2L/RZV2H, and RHUMI compiler + TFLite quantization integration.</p>
+              <button class="text-link open-modal" data-project="benchmarking">Inspect Architecture →</button>
+            </div>
+          </article>
+
+          <!-- 6. IoT Motor Fault -->
+          <article class="project-card reveal" data-category="iot-systems" data-project="iot-motor">
+            <div class="project-media">
+              <img src="assets/gifs/iot_motor_fault.gif" alt="IoT Motor Fault Detection animated demo" loading="lazy" />
+              <span class="media-badge">GIF DEMO</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Nordic Thingy:52</span><span>BLED112-V1</span><span>IoT ML</span>
+              </div>
+              <h3>Fault Motor Detection (IoT)</h3>
+              <p>Real-time motor bearing health prediction streaming vibration telemetry via Nordic Thingy:52 sensors and BLED112-V1 Bluetooth module.</p>
+              <button class="text-link open-modal" data-project="iot-motor">Inspect Architecture →</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Compact Projects -->
+        <div class="more-projects reveal">
+          <h3 class="sub-heading">Additional Production &amp; Tooling Systems</h3>
+          <div class="compact-grid">
+            <div class="compact-card" data-category="iot-systems">
+              <div class="compact-head">
+                <h4>BMS Hardware Simulator</h4>
+                <span class="pill">PyQt / Qt Designer</span>
+              </div>
+              <p>Python desktop application for Battery Management System projects that mimics hardware interfaces and simulates live telemetry data.</p>
+            </div>
+            <div class="compact-card" data-category="iot-systems">
+              <div class="compact-head">
+                <h4>Decision Support System (DSS)</h4>
+                <span class="pill">ML / Order Mgmt</span>
+              </div>
+              <p>Streamlines vendor selection by leveraging historical customer &amp; order data inside an integrated Order Management System.</p>
+            </div>
+            <div class="compact-card" data-category="cv-edge">
+              <div class="compact-head">
+                <h4>Enterprise Mask Detection</h4>
+                <span class="pill">OpenCV / DB</span>
+              </div>
+              <p>Automated workplace camera monitoring with live compliance display and database logging of non-compliant detections.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // TECHNICAL MATRIX</span>
+          <h2>Skills &amp; Platforms</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>AI, ML &amp; Gen-AI</h3>
+            <div class="chip-wrap">
+              <span>Python</span><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span>
+              <span>Transformers</span><span>Gen-AI</span><span>RAG</span><span>OpenAI</span><span>Hugging Face</span>
+              <span>Feature Engineering</span><span>Statistics</span><span>Data Mining</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Libraries &amp; Agentic Frameworks</h3>
+            <div class="chip-wrap">
+              <span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>OpenCV</span>
+              <span>Scikit-learn</span><span>NumPy</span><span>Pandas</span>
+              <span>LangChain</span><span>LangGraph</span><span>CrewAI</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Cloud, DevOps &amp; Deployment</h3>
+            <div class="chip-wrap">
+              <span>Docker</span><span>AWS EC2</span><span>AWS SageMaker</span><span>AWS RDS</span>
+              <span>IAM</span><span>Route 53</span><span>Load Balancer</span><span>Azure</span><span>Heroku</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Edge Hardware &amp; Boards Worked</h3>
+            <div class="chip-wrap">
+              <span>RZV2H</span><span>RZV2L</span><span>VK-RA8D1</span>
+              <span>EK-RA8D1</span><span>EK-RA8M1</span><span>i.MX RT600</span><span>ONNX</span><span>TFLite</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Backend, GUI &amp; Databases</h3>
+            <div class="chip-wrap">
+              <span>Flask</span><span>Django</span><span>PyQt</span><span>Qt Designer</span>
+              <span>Android Studio</span><span>FAISS</span><span>Pinecone</span><span>MySQL</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Data Visualization</h3>
+            <div class="chip-wrap">
+              <span>Grafana</span><span>Tableau</span><span>Amazon QuickSight</span>
+              <span>Matplotlib</span><span>Seaborn</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // CREDENTIALS</span>
+          <h2>Education, Certifications &amp; Languages</h2>
+        </div>
+        <div class="cred-grid">
+          <div class="cred-card reveal">
+            <span class="cred-type">DEGREE</span>
+            <h3>B.Tech in Electronics &amp; Communication</h3>
+            <p class="cred-org">Jawaharlal College of Engineering and Technology — Palakkad, Kerala</p>
+            <span class="cred-year">2014 — 2018</span>
+          </div>
+          <div class="cred-card reveal">
+            <span class="cred-type">CERTIFICATIONS</span>
+            <h3>Certified Data Scientist (IABAC)</h3>
+            <p class="cred-org">Datamites, Bangalore</p>
+            <h3 class="mt-sm">Embedded Systems</h3>
+            <p class="cred-org">Emertxe, Bangalore</p>
+          </div>
+          <div class="cred-card reveal">
+            <span class="cred-type">PARTICIPATIONS &amp; LANGUAGES</span>
+            <ul class="mini-list">
+              <li>In-plant Training at <strong>KELTRON</strong>, Trivandrum</li>
+              <li>Zonal round of <strong>NRC</strong> (ARK Techno Solutions &amp; Robocart.com)</li>
+            </ul>
+            <div class="lang-pills">
+              <span>English</span><span>Malayalam</span><span>Tamil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-info">
+            <span class="section-kicker">06 // LET'S BUILD</span>
+            <h2>Ready to Ship Edge AI or Gen-AI Systems?</h2>
+            <p>Available for senior AI/ML engineering, computer vision, edge optimization, and LLM architecture roles or consulting.</p>
+            <div class="contact-links">
+              <div class="contact-row">
+                <span class="c-label">Email</span>
+                <a href="mailto:agasthynathgs@gmail.com">agasthynathgs@gmail.com</a>
+                <button class="copy-btn" data-copy="agasthynathgs@gmail.com">Copy</button>
+              </div>
+              <div class="contact-row">
+                <span class="c-label">Phone</span>
+                <a href="tel:+919746976252">+91-9746976252</a>
+                <button class="copy-btn" data-copy="+91-9746976252">Copy</button>
+              </div>
+              <div class="contact-row">
+                <span class="c-label">Location</span>
+                <span>Kochi, Kerala, India</span>
+              </div>
+              <div class="social-row">
+                <a href="https://www.linkedin.com/in/agasthyanath-gs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+                <a href="https://github.com/Agasthyanath-GS" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <h3>Send a Quick Message</h3>
+            <label>
+              <span>Your Name</span>
+              <input type="text" id="cf-name" placeholder="Jane Doe" required />
+            </label>
+            <label>
+              <span>Your Email</span>
+              <input type="email" id="cf-email" placeholder="jane@company.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="cf-msg" rows="4" placeholder="Tell me about your AI/ML or Edge project..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary full-w">Open in Email Client →</button>
+            <p class="form-note" id="form-note"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Agasthyanath GS. Built for Edge AI, Computer Vision &amp; Gen-AI.</p>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <img id="modal-img" src="" alt="" class="modal-gif" />
+      <div class="modal-content">
+        <div class="project-tags" id="modal-tags"></div>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <ul id="modal-highlights" class="timeline-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
